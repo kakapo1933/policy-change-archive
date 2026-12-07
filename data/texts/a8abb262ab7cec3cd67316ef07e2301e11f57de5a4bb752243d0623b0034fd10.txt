@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-55HDR9CSS2"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-55HDR9CSS2');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#db6a41">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<meta name="description" content="感謝大家陪我們走過這美好的一役，期待下次的回歸">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:site_name" content="沈伯洋台北市長競選官方網站">
+<meta property="og:title" content="Future Soon">
+<meta property="og:description" content="感謝大家陪我們走過這美好的一役，期待下次的回歸">
+<meta property="og:image" content="https://puma.taipei/images/brand/future-soon-lockup.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Future Soon">
+<meta name="twitter:description" content="感謝大家陪我們走過這美好的一役，期待下次的回歸">
+<meta name="twitter:image" content="https://puma.taipei/images/brand/future-soon-lockup.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link
+href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap"
+rel="stylesheet"
+>
+<title>Future Soon — 沈伯洋台北市長競選官方網站</title>
+<link rel="stylesheet" href="/build/assets/app-BnQNHz18.css" /><link rel="stylesheet" href="/build/assets/puma-CjBrkYvT.css" /><link rel="stylesheet" href="/build/assets/puma-CSvobdiw.css" /> </head>
+<body>
+<main id="future-soon" class="page-shell"><section class="future-soon-page" aria-labelledby="future-soon-title">
+<div class="future-soon-page__content">
+<h1 id="future-soon-title" class="future-soon-page__title">
+<img
+src="/images/brand/future-soon-lockup.webp"
+alt="Future Soon"
+width="1000"
+height="283"
+>
+</h1>
+<p class="future-soon-page__message">感謝大家陪我們走過這美好的一役，期待下次的回歸</p>
+</div>
+</section></main>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"57670b95e29041ce87a0fb363c9375ee","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
